@@ -1,0 +1,32 @@
+
+  #==========================================
+
+    #END CRYSTAL TURRET CONFIGURATION
+
+  #==========================================
+
+  attack:
+    radius: 15.0
+    base-damage: 0.05
+    max-damage: 10.0
+    damage-increase-per-tick: 0.2
+    damage-interval-ticks: 6
+    target-lost-timeout-ticks: 40
+
+  health:
+    max-hp: 60.0
+    auto-heal-delay-seconds: 5
+    auto-heal-amount: 2.0
+    auto-heal-interval-seconds: 2
+
+  defense:
+    knockback-radius: 5.0
+    knockback-strength: 1.5
+    slowness-duration-ticks: 60
+
+  booting:
+    boot-time: 5
+
+  meltdown:
+    duration-seconds: 3
+    explosion-power: 6.0
