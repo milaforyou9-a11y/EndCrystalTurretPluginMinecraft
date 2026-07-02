@@ -1,0 +1,11 @@
+name: EndCrystalTurret
+version: '1.2.1'
+main: com.tinytakeover.turret.EndCrystalTurretPlugin
+api-version: '26.1'
+description: Advanced End Crystal Turret mechanics.
+
+commands:
+  crystalturret:
+    description: Main command for End Crystal Turret
+    usage: /crystalturret reload
+    permission: crystalturret.admin
